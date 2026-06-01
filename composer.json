@@ -1,0 +1,36 @@
+{
+    "name": "bigins/scriptor-sitemap",
+    "description": "Drop-in sitemap.xml for Scriptor 2.x: lists CMS pages and, when installed, scriptor-markdown-pages URLs.",
+    "type": "scriptor-plugin",
+    "license": "MIT",
+    "homepage": "https://github.com/bigin/scriptor-sitemap",
+    "keywords": ["scriptor", "scriptor-plugin", "cms", "sitemap", "seo", "xml"],
+    "authors": [
+        {
+            "name": "bigin",
+            "email": "juri.ehret@gmail.com",
+            "homepage": "https://ehret-studio.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "extra": {
+        "scriptor": {
+            "plugin": "Bigins\\ScriptorSitemap\\Plugin"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Bigins\\ScriptorSitemap\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "platform": {
+            "php": "8.2.0"
+        }
+    },
+    "minimum-stability": "stable"
+}
